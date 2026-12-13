@@ -34,4 +34,13 @@
 **Learn. Explore. Experience. Express. Repeat.**
 
 Just a student with a curious mind, a traveller's heart and a poet's soul. 🌻
+---
+
+### 📊 GitHub Stats
+
+<p align="left">
+  <img src="https://github-readme-stats.vercel.app/api?username=JBH26&show_icons=true&theme=tokyonight&hide_border=true" height="165" alt="JBH26 GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=JBH26&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="Top Languages" />
+</p>
+
 
